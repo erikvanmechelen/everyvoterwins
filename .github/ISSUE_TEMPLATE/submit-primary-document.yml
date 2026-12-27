@@ -1,0 +1,54 @@
+name: Submit a primary document
+description: Add a statute, court order, resolution, memo, packet, or other source readers can open themselves.
+title: "[Document]: "
+labels: ["primary-document"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please point to the original document. A scan, official PDF, Revisor page, or meeting packet is better than a summary. Do not upload files that contain private voter data.
+  - type: input
+    id: title
+    attributes:
+      label: Document title
+      placeholder: Example — Linwood Township Resolution 2026-07
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Document type
+      options:
+        - Statute or rule
+        - Court order or opinion
+        - Resolution or minutes
+        - Meeting packet
+        - Memo or letter
+        - Official dataset or map
+        - Other primary source
+    validations:
+      required: true
+  - type: input
+    id: date
+    attributes:
+      label: Document date
+      placeholder: YYYY-MM-DD
+  - type: input
+    id: url
+    attributes:
+      label: Public URL
+      description: Direct link to the Revisor, court, township, county, or other original source.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why this document matters
+      description: One or two sentences a careful reader can check against the source.
+    validations:
+      required: true
+  - type: input
+    id: place
+    attributes:
+      label: Related place or case
+      placeholder: Example — Oak Grove, Anoka County

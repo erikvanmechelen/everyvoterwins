@@ -1,0 +1,64 @@
+name: Submit a local case
+description: Share a town, city, or county action so other Minnesotans can check the record.
+title: "[Case]: "
+labels: ["local-case"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping build a public case file. Please link primary documents whenever you can. Do not include private contact details unless the person has agreed to be listed. Label anything that is still a lead or an open question.
+  - type: input
+    id: place
+    attributes:
+      label: Municipality or county
+      description: Example — Linwood Township, Anoka County
+      placeholder: City or township, county
+    validations:
+      required: true
+  - type: dropdown
+    id: action
+    attributes:
+      label: What happened
+      options:
+        - Adopted or used paper rosters
+        - Restored in-person voting in a mail-ballot precinct
+        - Requested an expanded post-election review
+        - Other local election action
+    validations:
+      required: true
+  - type: input
+    id: date
+    attributes:
+      label: Date of the vote, resolution, or reported action
+      placeholder: YYYY-MM-DD
+    validations:
+      required: true
+  - type: textarea
+    id: summary
+    attributes:
+      label: What the public record shows
+      description: Stick to what a reader can check. Separate a board vote from a later report about Election Day use.
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Primary documents and links
+      description: Resolutions, minutes, packets, court orders, county letters, or news reports.
+    validations:
+      required: true
+  - type: dropdown
+    id: tier
+    attributes:
+      label: Evidence tier for the main claim
+      options:
+        - Documented record
+        - Erik's account
+        - Open question
+    validations:
+      required: true
+  - type: textarea
+    id: questions
+    attributes:
+      label: Open questions
+      description: What still needs a clerk, auditor, minutes, or later record to confirm?
