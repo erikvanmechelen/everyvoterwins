@@ -179,6 +179,13 @@ function bindNav() {
   });
 }
 
+function restoreHash() {
+  const id = decodeURIComponent(location.hash.replace(/^#/, ""));
+  if (!id) return;
+  const target = document.getElementById(id);
+  if (target) target.scrollIntoView();
+}
+
 renderInventory();
 renderGaps();
 renderCases();
@@ -187,3 +194,9 @@ renderActions();
 bindFilters("gaps", renderGaps);
 bindFilters("library", renderDocuments);
 bindNav();
+restoreHash();
+window.addEventListener("load", restoreHash);
+window.addEventListener("hashchange", restoreHash);
+if (document.fonts?.ready) {
+  document.fonts.ready.then(restoreHash);
+}
