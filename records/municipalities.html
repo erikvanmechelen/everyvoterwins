@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Municipalities · Every Voter Wins</title>
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=Jost:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/site.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="draft-banner" role="status">V1 draft for review. Evidence tiers apply.</div>
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="brand" href="../index.html">
+          <strong>Every Voter Wins</strong>
+          <span>Municipality inventory</span>
+        </a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+        <nav class="site-nav" id="site-nav" aria-label="Primary">
+          <a href="../index.html">Home</a>
+          <a href="./">Records</a>
+          <a href="municipalities.html" aria-current="page">Municipalities</a>
+        </nav>
+      </div>
+    </header>
+    <main id="main" class="wrap records-main">
+      <p class="kicker">Public inventory</p>
+      <h1>Each municipality’s 2024 roster note and mail-ballot flag.</h1>
+      <p class="lede">
+        These rows come from the public columns of the working inventory. Campaign-planning
+        fields are not published. Always check the source link on the row.
+      </p>
+      <form class="search-panel paper" id="muni-form">
+        <label for="muni-q">Search municipalities</label>
+        <input id="muni-q" type="search" placeholder="County or municipality" />
+        <div class="filter-grid">
+          <label>County <select id="muni-county"></select></label>
+          <label>Roster status <select id="muni-roster"></select></label>
+          <label>Mail-ballot only <select id="muni-mail"></select></label>
+        </div>
+      </form>
+      <p class="meta" id="muni-status"></p>
+      <div class="result-list" id="muni-results"></div>
+    </main>
+    <script type="module" src="../js/municipalities.js"></script>
+  </body>
+</html>

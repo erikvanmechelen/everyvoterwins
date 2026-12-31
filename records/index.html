@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Records Reviewer · Every Voter Wins</title>
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=Jost:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/site.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="draft-banner" role="status">V1 draft for review. Evidence tiers apply.</div>
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="brand" href="../index.html">
+          <strong>Every Voter Wins</strong>
+          <span>Records Reviewer</span>
+        </a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+        <nav class="site-nav" id="site-nav" aria-label="Primary">
+          <a href="../index.html">Home</a>
+          <a href="./" aria-current="page">Records</a>
+          <a href="municipalities.html">Municipalities</a>
+          <a href="../docs/adding-records.md">Add a record</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main" class="wrap records-main">
+      <p class="kicker">Minnesota elections records</p>
+      <h1>Search the records, then open the original.</h1>
+      <p class="lede">
+        One search box covers the text and labels of every record in this starter file.
+        Each result opens the record, highlights the matching words, and links to the official source.
+      </p>
+      <p class="notice">
+        A name in these records only means it was written there. It is not an accusation.
+        Always check the original source.
+      </p>
+
+      <div class="stat-grid" id="record-counts"></div>
+      <div class="year-bars" id="year-bars" aria-label="Records by year"></div>
+
+      <form class="search-panel paper" id="search-form" role="search">
+        <label for="q">Search records</label>
+        <input id="q" name="q" type="search" placeholder="Try paper rosters, Oak Grove, 42 days" />
+        <div class="filter-grid">
+          <label>Kind <select id="kind"></select></label>
+          <label>County <select id="county"></select></label>
+          <label>Municipality <select id="municipality"></select></label>
+          <label>Year <select id="year"></select></label>
+          <label>Evidence tier <select id="tier"></select></label>
+        </div>
+      </form>
+
+      <p class="meta" id="result-status"></p>
+      <div class="result-list" id="results"></div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap footer-inner">
+        <p>Every Voter Wins · Records Reviewer</p>
+        <p class="meta">Always check the original source.</p>
+      </div>
+    </footer>
+    <script type="module" src="../js/records.js"></script>
+  </body>
+</html>
