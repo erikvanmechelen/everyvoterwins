@@ -410,7 +410,98 @@ h3 {
   margin: 1rem 0 0;
 }
 
+.records-main {
+  padding: 2rem 0 3rem;
+}
+
+.records-main h1 {
+  max-width: 18ch;
+}
+
+.notice {
+  background: #efe6d3;
+  border: 1px solid var(--line);
+  padding: 0.9rem 1rem;
+  margin: 1rem 0 1.4rem;
+}
+
+.search-panel label {
+  display: block;
+  margin-bottom: 0.8rem;
+  font-weight: 500;
+}
+
+.search-panel input,
+.search-panel select {
+  width: 100%;
+  margin-top: 0.3rem;
+  border: 1px solid var(--navy);
+  background: #fffdf8;
+  color: var(--ink);
+  font: inherit;
+  padding: 0.65rem 0.7rem;
+}
+
+.filter-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.8rem;
+}
+
+.year-bars {
+  display: flex;
+  align-items: end;
+  gap: 0.6rem;
+  overflow-x: auto;
+  margin: 0 0 1.2rem;
+  padding-bottom: 0.4rem;
+}
+
+.year-bar {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.2rem;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  min-width: 3.2rem;
+}
+
+.year-bar-fill {
+  display: block;
+  width: 1.4rem;
+  background: var(--navy);
+}
+
+.result-list {
+  display: grid;
+  gap: 0.8rem;
+}
+
+.result-card h2 {
+  font-size: 1.2rem;
+}
+
+.record-body {
+  margin-top: 1rem;
+  white-space: normal;
+}
+
+.source-link {
+  font-weight: 600;
+}
+
+mark {
+  background: #f0d7a8;
+  color: var(--navy);
+  padding: 0 0.1em;
+}
+
 @media (max-width: 860px) {
+  .filter-grid {
+    grid-template-columns: 1fr;
+  }
   .nav-toggle {
     display: inline-flex;
   }

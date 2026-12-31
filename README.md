@@ -13,11 +13,16 @@ This repository is the Version 1 static hub for [everyvoterwins.projectminnesota
 - Evidence-tier badges on claims: `Statute says`, `Documented record`, `Erik's account`, and `Open question`.
 - GitHub Issue templates for a local case and a primary document.
 
-The site is plain HTML, CSS, and JavaScript. There is no compile step.
+The Records Reviewer lives at `/records/`. After adding or editing a record, rebuild the search index:
+
+```bash
+python3 scripts/build_records.py
+```
 
 ## Local preview
 
 ```bash
+python3 scripts/build_records.py
 python3 -m http.server 8080
 ```
 
@@ -36,6 +41,10 @@ GitHub Pages settings:
 5. After DNS resolves, enable **Enforce HTTPS**.
 
 Until the custom domain is live, the same site is available at `https://erikvanmechelen.github.io/everyvoterwins/`.
+
+## Add a record
+
+See [docs/adding-records.md](docs/adding-records.md). Copy `records/_template.md`, fill in the fields, run `python3 scripts/build_records.py`, and commit. Or open a primary-document issue.
 
 ## Add a town or a document
 
